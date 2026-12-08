@@ -1,5 +1,9 @@
 # Game Tray
 
+![Game Tray cover illustration showing a controller in a blue tray](media/game-tray-cover.png)
+
+*Cover illustration. Screenshots below show the app in use.*
+
 Keep your game shortcuts within reach in an auto-hiding panel on the right edge of your Windows desktop. Open the tray with the mouse or a compatible Xbox controller, then select a shortcut to launch your game.
 
 ![Game Tray open along the right edge of the Windows desktop](screenshots/01-Tray-Open-Annotated.png)
