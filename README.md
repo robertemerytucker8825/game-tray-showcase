@@ -12,7 +12,7 @@ Keep your game shortcuts within reach in an auto-hiding panel on the right edge 
 - Scroll through your games in a two-column layout.
 - Adjust icon size, background tint, transparency, and hover colors.
 
-[Watch or download the demo](https://github.com/robertemerytucker8825/game-tray-showcase/raw/refs/heads/main/media/game-tray-demo.mp4) · [User guide](USER-GUIDE.md) · [Version notes](VERSION-NOTES.md)
+[Watch the full Game Tray demo on YouTube](https://www.youtube.com/watch?v=3yhdnVMYcTQ) · [User guide](USER-GUIDE.md) · [Version notes](VERSION-NOTES.md)
 
 ## Screenshots
 
