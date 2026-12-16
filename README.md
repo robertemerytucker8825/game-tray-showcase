@@ -6,13 +6,15 @@
 
 Keep your game shortcuts within reach in an auto-hiding panel on the right edge of your Windows desktop. Open the tray with the mouse or a compatible Xbox controller, then select a shortcut to launch your game.
 
+[Get Game Tray from Microsoft Store](https://apps.microsoft.com/detail/9N18S1MCGJSV) — Windows 11, x64 PC. Games are not included.
+
 ![Game Tray open along the right edge of the Windows desktop](screenshots/01-Tray-Open-Annotated.png)
 
 - Drag shortcuts into the tray, reorder them, and return them to the desktop when you want.
 - Scroll through your games in a two-column layout.
 - Adjust icon size, background tint, transparency, and hover colors.
 
-[Watch the full Game Tray demo on YouTube](https://www.youtube.com/watch?v=3yhdnVMYcTQ) · [User guide](USER-GUIDE.md) · [Version notes](VERSION-NOTES.md)
+[Watch the full Game Tray demo on YouTube](https://www.youtube.com/watch?v=3yhdnVMYcTQ) · [Watch the Short](https://www.youtube.com/shorts/S8Ahc5liR5c) · [User guide](USER-GUIDE.md) · [Version notes](VERSION-NOTES.md)
 
 ## Screenshots
 
