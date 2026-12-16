@@ -1,5 +1,7 @@
 # Game Tray user guide
 
+[Install Game Tray from Microsoft Store](https://apps.microsoft.com/detail/9N18S1MCGJSV). Requires Windows 11 on an x64 PC; games are not included.
+
 ## Open and launch
 
 Hover over the slim gray handle at the right edge of your main screen. Move away to let the tray hide. Scroll over the icons to see more games, then click an icon to launch it. The tray and handle hide while a fullscreen app is in front.
@@ -19,3 +21,11 @@ Drag an icon back to the desktop or right-click it and choose **Restore to deskt
 Open **Settings** to adjust icon size, transparency, tint and highlight colors. Select **Save** to keep your changes. The notification-area menu also lets you pause edge activation or exit Game Tray.
 
 For questions and bug reports, follow the Discord link on [Robert Tucker’s developer profile](https://github.com/robertemerytucker8825).
+
+## Store installation and removal
+
+The Store edition keeps your collection, settings and protected shortcut icons in the **GameTray Data** folder in your Windows user folder. Existing saved data is copied on first launch; its old copy is retained.
+
+Before uninstalling, use **Restore all shortcuts to desktop**, then **Exit Game Tray**, and remove the app through Windows Settings. Store uninstall does not restore shortcuts automatically and does not uninstall your games. Keep the GameTray Data folder so restored shortcuts retain their icon pictures and saved data is available after reinstalling.
+
+Optional automatic startup is controlled through Game Tray Settings and Windows **Settings → Apps → Startup**.
