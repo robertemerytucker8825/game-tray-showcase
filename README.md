@@ -16,6 +16,11 @@ Keep your game shortcuts within reach in an auto-hiding panel on the right edge 
 
 [Watch the full Game Tray demo on YouTube](https://www.youtube.com/watch?v=3yhdnVMYcTQ) · [Watch the Short](https://www.youtube.com/shorts/S8Ahc5liR5c) · [User guide](USER-GUIDE.md) · [Version notes](VERSION-NOTES.md)
 
+## What's new in v1.1.13
+
+- **Edge activation:** Right-click the Game Tray notification-area icon and use the checked **Edge activation** menu item to turn mouse-edge activation on or off. Your choice is remembered across app and Windows restarts.
+- **Controller activation:** A compatible controller can still open Game Tray when mouse-edge activation is turned off, provided controller activation is enabled in Settings.
+
 ## Screenshots
 
 [Select a game](screenshots/02-Launch-Selection-Annotated.png) · [Add a shortcut](screenshots/03-Shortcut-Transfer-Annotated.png) · [Arrange your games](screenshots/04-Arrange-Icons-Annotated.png) · [Customize Settings](screenshots/05-Appearance-Settings-Annotated.png) · [See the hover highlight](screenshots/07-Hover-Highlight-Annotated.png)
